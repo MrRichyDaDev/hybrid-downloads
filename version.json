@@ -1,9 +1,9 @@
 {
-  "version": "3.21.78",
-  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.78/Hybrid-Setup-3.21.78.exe",
-  "sha256": "b3b87bb2e1542485f65da7006cc3d4bfcfe1dbf3a095617fb18d585f95c72fdb",
-  "size": 201655613,
+  "version": "3.21.80",
+  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.80/Hybrid-Setup-3.21.80.exe",
+  "sha256": "10fca968a3df8dc5a2f3c7bddb935f666dcb499b77c3d50f91ec9cff8909c75a",
+  "size": 201592547,
   "force": true,
   "minVersion": "3.21.10",
-  "notes": "Set up ChatGPT, Claude, or local models from one screen. The owner panel supports custom license durations in days, hours, and minutes."
+  "notes": "Modeling has a new Detail button: select a block or cylinder and add edge trim, bolts, brickwork, planks, windows, a door, panels, a vent or greenery as parts you can edit (cylinders take trim and bolts). Windows and doors sit on top of brickwork, and adding a style again replaces it. The AI can use the same detail tool. The home screen has a cleaner, more professional layout. The Model toolbar and Inspector fit narrow windows better, and Design layer names are easier to read. There are also fixes to the side menu, Settings, the Icon library and the VFX preview. Local models now use Ollama's own chat connection and have a new memory setting; this part has not been tried with a real model yet."
 }
