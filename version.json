@@ -1,9 +1,9 @@
 {
-  "version": "3.21.86",
-  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.86/Hybrid-Setup-3.21.86.exe",
-  "sha256": "08002cbe2e0be3a907bde6e4f20b4804d715372ff22ecd5450365df143d58379",
-  "size": 201735100,
+  "version": "3.21.87",
+  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.87/Hybrid-Setup-3.21.87.exe",
+  "sha256": "cb34679cd90dcfa4982bee27358aa4f484e5bb42d6fc547e1a0b2ce285aaf7e0",
+  "size": 201656085,
   "force": true,
   "minVersion": "3.21.10",
-  "notes": "A near-black and charcoal-gray desktop theme with light gray controls."
+  "notes": "Models: all 31 ready-made models are more detailed in the realistic style (trim, framing, planks, hardware and signage), checked in Roblox Studio. Cheaper Claude builds: tool search now understands several words and several tool names at once, so fewer repeat searches."
 }
