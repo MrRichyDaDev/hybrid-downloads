@@ -1,9 +1,9 @@
 {
-  "version": "3.21.80",
-  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.80/Hybrid-Setup-3.21.80.exe",
-  "sha256": "10fca968a3df8dc5a2f3c7bddb935f666dcb499b77c3d50f91ec9cff8909c75a",
-  "size": 201592547,
+  "version": "3.21.81",
+  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.81/Hybrid-Setup-3.21.81.exe",
+  "sha256": "05bcf8bd8139296c6b3283f9201e036fd10d76b79064de4739fa64195f4e6448",
+  "size": 201641125,
   "force": true,
   "minVersion": "3.21.10",
-  "notes": "Modeling has a new Detail button: select a block or cylinder and add edge trim, bolts, brickwork, planks, windows, a door, panels, a vent or greenery as parts you can edit (cylinders take trim and bolts). Windows and doors sit on top of brickwork, and adding a style again replaces it. The AI can use the same detail tool. The home screen has a cleaner, more professional layout. The Model toolbar and Inspector fit narrow windows better, and Design layer names are easier to read. There are also fixes to the side menu, Settings, the Icon library and the VFX preview. Local models now use Ollama's own chat connection and have a new memory setting; this part has not been tried with a real model yet."
+  "notes": "New Clothing and Trailer workspaces, detailed building generator, 19 new VFX recipes and 6 animations. Opus uses about 21% fewer prompt tokens and the app starts faster. New Claude-style look (Claude dark only) with workspace tabs and a status bar."
 }
