@@ -1,9 +1,9 @@
 {
-  "version": "3.21.81",
-  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.81/Hybrid-Setup-3.21.81.exe",
-  "sha256": "05bcf8bd8139296c6b3283f9201e036fd10d76b79064de4739fa64195f4e6448",
-  "size": 201641125,
+  "version": "3.21.82",
+  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.82/Hybrid-Setup-3.21.82.exe",
+  "sha256": "540172866b9a71c3fad570d192847ec7f94ee7f7c4bb7cb1626ea01f4f70a197",
+  "size": 201643430,
   "force": true,
   "minVersion": "3.21.10",
-  "notes": "New Clothing and Trailer workspaces, detailed building generator, 19 new VFX recipes and 6 animations. Opus uses about 21% fewer prompt tokens and the app starts faster. New Claude-style look (Claude dark only) with workspace tabs and a status bar."
+  "notes": "Lower Claude usage: Hybrid no longer spends an extra model turn re-checking a build when its own checks find nothing wrong. Duo mode stops as soon as the second model finds nothing to change instead of running every round. Fixed a false triangle-limit warning in the Model workspace that triggered pointless repair passes. 3D snapshots now zoom in on your latest work, so small pieces next to big ones can be judged properly. Safer replace in model sculpting: it only removes the pieces it names, and duplicate part ids are repaired."
 }
