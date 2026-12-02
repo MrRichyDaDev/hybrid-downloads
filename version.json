@@ -1,9 +1,9 @@
 {
-  "version": "3.21.84",
-  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.84/Hybrid-Setup-3.21.84.exe",
-  "sha256": "9cf739f47ce3959e08c7a8019f339fed2bcf93a77c129ea47b902e9c39bd3c08",
-  "size": 201734182,
+  "version": "3.21.85",
+  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.85/Hybrid-Setup-3.21.85.exe",
+  "sha256": "febe5c9c3b0c85f0fdbcdfa93d3cb47d67c911e59e4b43c044640901ca9bebd9",
+  "size": 201735250,
   "force": true,
   "minVersion": "3.21.10",
-  "notes": "A warmer Hybrid desktop design, a quicker way to start a prompt, and more automatic checks for Design and Modeling."
+  "notes": "A cooler blue desktop design, adjustable seam repair for imported meshes, and better workspace guidance for multiline requests."
 }
