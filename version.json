@@ -1,9 +1,9 @@
 {
-  "version": "3.21.83",
-  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.83/Hybrid-Setup-3.21.83.exe",
-  "sha256": "ff8de56caa30b3f594cbfb371c6b9e0568da8a6482c89d6e9b4ea575856c6ca3",
-  "size": 201648536,
+  "version": "3.21.84",
+  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.84/Hybrid-Setup-3.21.84.exe",
+  "sha256": "9cf739f47ce3959e08c7a8019f339fed2bcf93a77c129ea47b902e9c39bd3c08",
+  "size": 201734182,
   "force": true,
   "minVersion": "3.21.10",
-  "notes": "Map building: new relief on decorated maps (a solid rock or snow ridge around the edge, stepped hills, banks and a glassy surface for water, ground patches). The 3D viewport no longer turns big maps black (grid and fog now scale with the scene), map-sized scenes get corner and low-angle snapshots, and crowded scene groups start closed. Claude (Sonnet) now builds preset UI screens with build_stud_ui. Reference pictures give models exact measured colors, and the model check flags missing ones. Sleeker interface pass."
+  "notes": "A warmer Hybrid desktop design, a quicker way to start a prompt, and more automatic checks for Design and Modeling."
 }
