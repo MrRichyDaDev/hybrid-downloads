@@ -1,9 +1,9 @@
 {
-  "version": "3.21.85",
-  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.85/Hybrid-Setup-3.21.85.exe",
-  "sha256": "febe5c9c3b0c85f0fdbcdfa93d3cb47d67c911e59e4b43c044640901ca9bebd9",
-  "size": 201735250,
+  "version": "3.21.86",
+  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.86/Hybrid-Setup-3.21.86.exe",
+  "sha256": "08002cbe2e0be3a907bde6e4f20b4804d715372ff22ecd5450365df143d58379",
+  "size": 201735100,
   "force": true,
   "minVersion": "3.21.10",
-  "notes": "A cooler blue desktop design, adjustable seam repair for imported meshes, and better workspace guidance for multiline requests."
+  "notes": "A near-black and charcoal-gray desktop theme with light gray controls."
 }
