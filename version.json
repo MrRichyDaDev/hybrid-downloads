@@ -1,9 +1,9 @@
 {
-  "version": "3.21.89",
-  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.89/Hybrid-Setup-3.21.89.exe",
-  "sha256": "4abeac130f28ba23f0a699bdb0351909c55e5c5335e66b3d7a3c7e45da54c593",
-  "size": 202085470,
+  "version": "3.21.90",
+  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.90/Hybrid-Setup-3.21.90.exe",
+  "sha256": "0b22a5caed2c8dc24c0127470dc4c14cd8b7607d34cfe4bd2e18e45da90e948e",
+  "size": 202176042,
   "force": true,
   "minVersion": "3.21.10",
-  "notes": "Security update. The AI's file tools now stay inside Hybrid's own folders and your attached files, so a web page it reads cannot make it open or change other files on your PC. To have Claude read a file from somewhere else, attach it to the chat. Files the AI saves can no longer be programs. Web reading refuses addresses on your own PC or home network. The app window is locked down further, and turning on bypass permissions now asks you to confirm. The built-in browser engine has its latest security fixes."
+  "notes": "Turn a reference image into an editable creature mesh with local Hunyuan3D. Hybrid Model repairs, sizes, and exports the mesh as FBX or GLB. Photo-to-mesh generation requires the optional Hunyuan3D-2 WinPortable runtime and an NVIDIA GPU with at least 8 GB of VRAM."
 }
