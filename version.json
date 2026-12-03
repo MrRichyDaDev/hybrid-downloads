@@ -1,9 +1,9 @@
 {
-  "version": "3.21.88",
-  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.88/Hybrid-Setup-3.21.88.exe",
-  "sha256": "997270d4adfe1d6ebc4da36c94edf4f39acd12353b99c3e438e71b3710a08226",
-  "size": 202102793,
+  "version": "3.21.89",
+  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.89/Hybrid-Setup-3.21.89.exe",
+  "sha256": "4abeac130f28ba23f0a699bdb0351909c55e5c5335e66b3d7a3c7e45da54c593",
+  "size": 202085470,
   "force": true,
   "minVersion": "3.21.10",
-  "notes": "Claude can now draw your icons as transparent PNGs. Chat shows each step in plain English and ends with a card of what was made and checked. New clay view in Model lets you judge a shape without colour. Fixed: asking for icons could build a whole game system and cover the icons. Fixed: a sent message could come back after restarting. Hybrid is now better protected against tampering, and the installer shows a terms page. Right after updating, stay online for a moment so your plan can be confirmed."
+  "notes": "Security update. The AI's file tools now stay inside Hybrid's own folders and your attached files, so a web page it reads cannot make it open or change other files on your PC. To have Claude read a file from somewhere else, attach it to the chat. Files the AI saves can no longer be programs. Web reading refuses addresses on your own PC or home network. The app window is locked down further, and turning on bypass permissions now asks you to confirm. The built-in browser engine has its latest security fixes."
 }
