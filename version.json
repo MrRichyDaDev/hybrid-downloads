@@ -1,9 +1,9 @@
 {
-  "version": "3.21.92",
-  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.92/Hybrid-Setup-3.21.92.exe",
-  "sha256": "f34211603960850c6f521a79039227393a6ea79c5639bc916b0c23d82ef1c06f",
-  "size": 202179207,
+  "version": "3.21.93",
+  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.93/Hybrid-Setup-3.21.93.exe",
+  "sha256": "0dc3d15735b59c33a18ed94399e06a8e1217980e25bfdc2e05cc846e3ca173a7",
+  "size": 202096569,
   "force": true,
   "minVersion": "3.21.10",
-  "notes": "Usage Saver starts on for new installs. Model keeps exact sharp edges and smoother tapers, Design grids handle mixed card sizes, and VFX loops preserve particles through the transition."
+  "notes": "Security fix for creature building from a picture. Hybrid no longer looks for its Python tools on a guessed E: drive. The first time you build a creature from a picture, choose your Hunyuan3D2_WinPortable folder and Hybrid remembers it."
 }
