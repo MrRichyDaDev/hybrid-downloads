@@ -1,9 +1,9 @@
 {
-  "version": "3.21.93",
-  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.93/Hybrid-Setup-3.21.93.exe",
-  "sha256": "0dc3d15735b59c33a18ed94399e06a8e1217980e25bfdc2e05cc846e3ca173a7",
-  "size": 202096569,
+  "version": "3.21.94",
+  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.94/Hybrid-Setup-3.21.94.exe",
+  "sha256": "12e07fb605616e63cf8083ecbe8863d20dad9a2b5bd76561d631c7ab64ba543c",
+  "size": 202109213,
   "force": true,
   "minVersion": "3.21.10",
-  "notes": "Security fix for creature building from a picture. Hybrid no longer looks for its Python tools on a guessed E: drive. The first time you build a creature from a picture, choose your Hunyuan3D2_WinPortable folder and Hybrid remembers it."
+  "notes": "Calmer interface: a slimmer side rail that opens on hover, grouped AI steps, build history by date and pictures of what was built in the chat. Screens Hybrid builds are easier to tap on phones, themes have matching headers, and unreadable theme text is fixed. Animations: the 3D preview is no longer mirrored, exported easing now matches the preview, and the AI gets measurements of reach, floor contact and timing. Animation and effect requests use less AI. GPT-6.1 Sol is listed near the top, and Sol models think a bit more on build requests."
 }
