@@ -1,9 +1,9 @@
 {
-  "version": "3.21.90",
-  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.90/Hybrid-Setup-3.21.90.exe",
-  "sha256": "0b22a5caed2c8dc24c0127470dc4c14cd8b7607d34cfe4bd2e18e45da90e948e",
-  "size": 202176042,
+  "version": "3.21.92",
+  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.92/Hybrid-Setup-3.21.92.exe",
+  "sha256": "f34211603960850c6f521a79039227393a6ea79c5639bc916b0c23d82ef1c06f",
+  "size": 202179207,
   "force": true,
   "minVersion": "3.21.10",
-  "notes": "Turn a reference image into an editable creature mesh with local Hunyuan3D. Hybrid Model repairs, sizes, and exports the mesh as FBX or GLB. Photo-to-mesh generation requires the optional Hunyuan3D-2 WinPortable runtime and an NVIDIA GPU with at least 8 GB of VRAM."
+  "notes": "Usage Saver starts on for new installs. Model keeps exact sharp edges and smoother tapers, Design grids handle mixed card sizes, and VFX loops preserve particles through the transition."
 }
