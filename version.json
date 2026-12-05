@@ -1,9 +1,9 @@
 {
-  "version": "3.21.98",
-  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.98/Hybrid-Setup-3.21.98.exe",
-  "sha256": "f9e8e33d61bd3bf0eb90df42cd8dd0faea452ee2768fa995bbd277924803d753",
-  "size": 202132258,
+  "version": "3.21.99",
+  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.99/Hybrid-Setup-3.21.99.exe",
+  "sha256": "7be5280d9683a25c87a9562670e69eb48001fadd83d0faff6c727e753f189caa",
+  "size": 202140311,
   "force": true,
   "minVersion": "3.21.10",
-  "notes": "Follow-up edits work: after Hybrid builds something, ask for a change like \"make the roof red\" and it can read and edit it. Better at understanding plain requests and finding the right icon. Cleaner model toolbar: the occasional tools are now in a \"...\" menu."
+  "notes": "Pick a UI style in the model menu, including a new ASYM style (asymmetrical horror). New built-in skills for UI making, trailers, modeling from references and building maps in stages. Style skills only turn on with their style. Build requests now carry short craft tips, which adds a little to each one. Better icon picks for game words. Empty Effects and Graphics pages now show where to start."
 }
