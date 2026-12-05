@@ -1,9 +1,9 @@
 {
-  "version": "3.21.94",
-  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.94/Hybrid-Setup-3.21.94.exe",
-  "sha256": "12e07fb605616e63cf8083ecbe8863d20dad9a2b5bd76561d631c7ab64ba543c",
-  "size": 202109213,
+  "version": "3.21.95",
+  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.95/Hybrid-Setup-3.21.95.exe",
+  "sha256": "afb8fbc0e4b1211c53e2cce093d54ec9fbe6146f459a30ede1f6ee38d6c43610",
+  "size": 202123989,
   "force": true,
   "minVersion": "3.21.10",
-  "notes": "Calmer interface: a slimmer side rail that opens on hover, grouped AI steps, build history by date and pictures of what was built in the chat. Screens Hybrid builds are easier to tap on phones, themes have matching headers, and unreadable theme text is fixed. Animations: the 3D preview is no longer mirrored, exported easing now matches the preview, and the AI gets measurements of reach, floor contact and timing. Animation and effect requests use less AI. GPT-6.1 Sol is listed near the top, and Sol models think a bit more on build requests."
+  "notes": "A new look: true black with liquid glass panels, 3D cards that follow your mouse and subtle red and yellow light. Home is now a dashboard with your build counts, workspace tiles, connections, a week of activity and your last builds. New Claude savings view, on Home and under More: what your Claude requests cost, and what context reuse saved against paying full price for every token. Claude's own apps reuse context too. Menu names stay visible in small windows."
 }
