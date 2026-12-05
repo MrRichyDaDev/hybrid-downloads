@@ -1,9 +1,9 @@
 {
-  "version": "3.21.100",
-  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.100/Hybrid-Setup-3.21.100.exe",
-  "sha256": "07aeba9d8b0c3e21947e4117237d8fc9fac5ad65162924cec7c032a87889d66b",
-  "size": 202156018,
+  "version": "3.21.101",
+  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.101/Hybrid-Setup-3.21.101.exe",
+  "sha256": "67356a1b3ea55b366075ae678925bfe57807a139366616bf43d8fa410794bd8f",
+  "size": 202447267,
   "force": true,
   "minVersion": "3.21.10",
-  "notes": "Deeper OLED blacks, clearer glass edges, and less blur. Edit GFX layers individually, compare attached references during review, and preserve more Model finishes in GLB exports."
+  "notes": "Project memory: Hybrid keeps short notes of finished work on your PC and adds only the matching ones to new requests. You can turn it off or delete the notes in Settings. Pictures on this PC can now choose the best downloaded model for each job. New: with the Wan 1.3B model, Hybrid can make animated 4x4 flipbook sheets for fire, smoke and magic effects. Pictures made on this PC now stop if the graphics card gets too hot. Security update: the app now runs on Electron 45.6.1."
 }
