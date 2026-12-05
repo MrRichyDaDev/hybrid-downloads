@@ -1,9 +1,9 @@
 {
-  "version": "3.21.96",
-  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.96/Hybrid-Setup-3.21.96.exe",
-  "sha256": "82d756427cb8e853b708c676df4366563a5c50a106cf3710bfe3406a5add2dce",
-  "size": 202129123,
+  "version": "3.21.97",
+  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.97/Hybrid-Setup-3.21.97.exe",
+  "sha256": "a619041008702a73f70344d59798f7908223aa7328f9153de37967a72fc86e90",
+  "size": 202212556,
   "force": true,
   "minVersion": "3.21.10",
-  "notes": "A calmer Hybrid that puts the chat first, with far fewer buttons. Home is the message box, one Workspaces button (Ctrl+9 opens a searchable list) and a few starter ideas. Less used tools are in small more menus beside the message box and in the top bar, Files is under More, and most workspace toolbar actions are now small icons with names on hover. Also fixed: the token count in the bottom bar opens your usage again, and the Quest board idea has its icon."
+  "notes": "Windows beta. Hybrid sends less repeated ChatGPT context, shows new and reused input in Usage, and makes the glass interface lighter to render. Usage Saver is on by default."
 }
