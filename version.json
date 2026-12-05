@@ -1,9 +1,9 @@
 {
-  "version": "3.21.97",
-  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.97/Hybrid-Setup-3.21.97.exe",
-  "sha256": "a619041008702a73f70344d59798f7908223aa7328f9153de37967a72fc86e90",
-  "size": 202212556,
+  "version": "3.21.98",
+  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.98/Hybrid-Setup-3.21.98.exe",
+  "sha256": "f9e8e33d61bd3bf0eb90df42cd8dd0faea452ee2768fa995bbd277924803d753",
+  "size": 202132258,
   "force": true,
   "minVersion": "3.21.10",
-  "notes": "Windows beta. Hybrid sends less repeated ChatGPT context, shows new and reused input in Usage, and makes the glass interface lighter to render. Usage Saver is on by default."
+  "notes": "Follow-up edits work: after Hybrid builds something, ask for a change like \"make the roof red\" and it can read and edit it. Better at understanding plain requests and finding the right icon. Cleaner model toolbar: the occasional tools are now in a \"...\" menu."
 }
