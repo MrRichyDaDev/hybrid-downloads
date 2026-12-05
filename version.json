@@ -1,9 +1,9 @@
 {
-  "version": "3.21.95",
-  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.95/Hybrid-Setup-3.21.95.exe",
-  "sha256": "afb8fbc0e4b1211c53e2cce093d54ec9fbe6146f459a30ede1f6ee38d6c43610",
-  "size": 202123989,
+  "version": "3.21.96",
+  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.96/Hybrid-Setup-3.21.96.exe",
+  "sha256": "82d756427cb8e853b708c676df4366563a5c50a106cf3710bfe3406a5add2dce",
+  "size": 202129123,
   "force": true,
   "minVersion": "3.21.10",
-  "notes": "A new look: true black with liquid glass panels, 3D cards that follow your mouse and subtle red and yellow light. Home is now a dashboard with your build counts, workspace tiles, connections, a week of activity and your last builds. New Claude savings view, on Home and under More: what your Claude requests cost, and what context reuse saved against paying full price for every token. Claude's own apps reuse context too. Menu names stay visible in small windows."
+  "notes": "A calmer Hybrid that puts the chat first, with far fewer buttons. Home is the message box, one Workspaces button (Ctrl+9 opens a searchable list) and a few starter ideas. Less used tools are in small more menus beside the message box and in the top bar, Files is under More, and most workspace toolbar actions are now small icons with names on hover. Also fixed: the token count in the bottom bar opens your usage again, and the Quest board idea has its icon."
 }
