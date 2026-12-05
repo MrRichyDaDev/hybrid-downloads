@@ -1,9 +1,9 @@
 {
-  "version": "3.21.99",
-  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.99/Hybrid-Setup-3.21.99.exe",
-  "sha256": "7be5280d9683a25c87a9562670e69eb48001fadd83d0faff6c727e753f189caa",
-  "size": 202140311,
+  "version": "3.21.100",
+  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.100/Hybrid-Setup-3.21.100.exe",
+  "sha256": "07aeba9d8b0c3e21947e4117237d8fc9fac5ad65162924cec7c032a87889d66b",
+  "size": 202156018,
   "force": true,
   "minVersion": "3.21.10",
-  "notes": "Pick a UI style in the model menu, including a new ASYM style (asymmetrical horror). New built-in skills for UI making, trailers, modeling from references and building maps in stages. Style skills only turn on with their style. Build requests now carry short craft tips, which adds a little to each one. Better icon picks for game words. Empty Effects and Graphics pages now show where to start."
+  "notes": "Deeper OLED blacks, clearer glass edges, and less blur. Edit GFX layers individually, compare attached references during review, and preserve more Model finishes in GLB exports."
 }
