@@ -1,9 +1,9 @@
 {
-  "version": "3.21.103",
-  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.103/Hybrid-Setup-3.21.103.exe",
-  "sha256": "bfe068d5feb38421b974d01a1f9585b97b9273356475efb72bcc86e2b302259e",
-  "size": 208140547,
+  "version": "3.21.104",
+  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.104/Hybrid-Setup-3.21.104.exe",
+  "sha256": "a1c0fee6c646a0e4ed9dab65e43d283de4f311ef7f8cc48453bb471de4877729",
+  "size": 208156431,
   "force": true,
   "minVersion": "3.21.10",
-  "notes": "New Game Outlook workspace estimates how many players your Roblox game could have online from its name, thumbnail and ad budget, and shows real similar games for comparison. Supercharge now asks about your game, gathers reference pictures of similar games on its own and writes a skill for your kind of game. The AI can propose reusable tools of its own, which you approve first. Fewer failed tool calls and a cleaner tab bar."
+  "notes": "Twenty new built-in skills (67 in all) and a search box in the Skills view. Eight new animation presets (Kneel, Facepalm, Stretch, Flex, Nod, Shake head, Beckon, Aim rifle) and a livelier Wave. Thirteen new ready-made models: shield, potion, gravestone, bed, chair, anvil, cauldron, torch, crystal, cannon, throne, bookshelf and boat. The AI finds guide topics and model tools more often."
 }
