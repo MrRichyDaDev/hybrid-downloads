@@ -1,9 +1,9 @@
 {
-  "version": "3.21.101",
-  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.101/Hybrid-Setup-3.21.101.exe",
-  "sha256": "67356a1b3ea55b366075ae678925bfe57807a139366616bf43d8fa410794bd8f",
-  "size": 202447267,
+  "version": "3.21.102",
+  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.102/Hybrid-Setup-3.21.102.exe",
+  "sha256": "e6e07a73549c161109b4ce94dcbc9fed5ca22c20b2442f76435dcd95f9f59caf",
+  "size": 208101448,
   "force": true,
   "minVersion": "3.21.10",
-  "notes": "Project memory: Hybrid keeps short notes of finished work on your PC and adds only the matching ones to new requests. You can turn it off or delete the notes in Settings. Pictures on this PC can now choose the best downloaded model for each job. New: with the Wan 1.3B model, Hybrid can make animated 4x4 flipbook sheets for fire, smoke and magic effects. Pictures made on this PC now stop if the graphics card gets too hot. Security update: the app now runs on Electron 45.6.1."
+  "notes": "Voice dictation is rebuilt and far more accurate, including Roblox names such as RemoteEvent, ParticleEmitter and TweenService. It now runs on your PC with the NVIDIA Parakeet speech model, so your voice stays on your computer. The first press of the mic offers a one-time 482 MB download of the model. New listening, writing and microphone error messages show what is happening. Saying “send it” and “scratch that” still works. English only."
 }
