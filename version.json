@@ -1,9 +1,9 @@
 {
-  "version": "3.21.104",
-  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.104/Hybrid-Setup-3.21.104.exe",
-  "sha256": "a1c0fee6c646a0e4ed9dab65e43d283de4f311ef7f8cc48453bb471de4877729",
-  "size": 208156431,
+  "version": "3.21.105",
+  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.105/Hybrid-Setup-3.21.105.exe",
+  "sha256": "a5132f6e96ad2bece771b733eeac55b2b62e541cf8f7f584a611f4722c818a2a",
+  "size": 208157233,
   "force": true,
   "minVersion": "3.21.10",
-  "notes": "Twenty new built-in skills (67 in all) and a search box in the Skills view. Eight new animation presets (Kneel, Facepalm, Stretch, Flex, Nod, Shake head, Beckon, Aim rifle) and a livelier Wave. Thirteen new ready-made models: shield, potion, gravestone, bed, chair, anvil, cauldron, torch, crystal, cannon, throne, bookshelf and boat. The AI finds guide topics and model tools more often."
+  "notes": "Claude now places the ready-made models (shield, bed, chair, throne, cauldron, bookshelf, chest, lamp and more) instead of building them part by part, which cuts the cost of those requests a lot. The Facepalm animation now puts the hand in front of the face instead of inside the head, and the animation guide keeps a fitting preset instead of rewriting it."
 }
