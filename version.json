@@ -1,9 +1,9 @@
 {
-  "version": "3.21.105",
-  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.105/Hybrid-Setup-3.21.105.exe",
-  "sha256": "a5132f6e96ad2bece771b733eeac55b2b62e541cf8f7f584a611f4722c818a2a",
-  "size": 208157233,
+  "version": "3.21.106",
+  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.106/Hybrid-Setup-3.21.106.exe",
+  "sha256": "0cbde6b5e76aed8a49ba64ba294b1166014dc0e5c23c4361198c1e1aeac9f42f",
+  "size": 208160886,
   "force": true,
   "minVersion": "3.21.10",
-  "notes": "Claude now places the ready-made models (shield, bed, chair, throne, cauldron, bookshelf, chest, lamp and more) instead of building them part by part, which cuts the cost of those requests a lot. The Facepalm animation now puts the hand in front of the face instead of inside the head, and the animation guide keeps a fitting preset instead of rewriting it."
+  "notes": "Much lower Claude usage when Usage Saver is off: each chat now starts with the tools and guides the request needs, not the whole set. Usage Saver is on by default and asks before you switch it off. Requests for an existing preset (animation, ready-made model, settings panel) run without an AI call. Follow-up messages reuse repeated guidance and identical tool results."
 }
