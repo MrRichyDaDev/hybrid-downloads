@@ -1,9 +1,9 @@
 {
-  "version": "3.21.108",
-  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.108/Hybrid-Setup-3.21.108.exe",
-  "sha256": "e6679ada4f840396d059201f0f99eca45fbbc626ad043d3674f17be8873a30c2",
-  "size": 208317378,
+  "version": "3.21.109",
+  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.109/Hybrid-Setup-3.21.109.exe",
+  "sha256": "28d1f4fe8e3e9b6b16d6cfea07668e7767075ed5e5df9ce6f7a6b7d45e081364",
+  "size": 208202006,
   "force": true,
   "minVersion": "3.21.10",
-  "notes": "Create editable gateways with open passages and a new native Options panel. Hybrid can save requested local Roblox UI exports when a build reaches its tool limit. VFX edits preserve timeline links, animation edits preserve untouched joints, and map spawns face the first route."
+  "notes": "The message box now has a Claude-style layout in black glass: a plus menu, a permission selector (Ask first, Power, Unlimited, Bypass), a usage ring, the model picker and send. Attach, microphone and send icons always draw. Roblox Sentinel checks generated scripts for common mistakes at no model cost, and each Claude model gets its own modeling method. Dictation understands end list. Settings can show and clear saved web pages."
 }
