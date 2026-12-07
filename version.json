@@ -1,9 +1,9 @@
 {
-  "version": "3.21.110",
-  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.110/Hybrid-Setup-3.21.110.exe",
-  "sha256": "76521b8cf43bed84a1ac012f31878e5450d981ff849c668ac01aa24eba07ac80",
-  "size": 208203339,
+  "version": "3.21.111",
+  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.111/Hybrid-Setup-3.21.111.exe",
+  "sha256": "ce20f82e087c880a1ba972ec25f4ff9f24d55a31fa96e3bc7779506d9ec709a7",
+  "size": 208418467,
   "force": true,
   "minVersion": "3.21.10",
-  "notes": "Hybrid now has ready-made realistic gun models: an AK-pattern rifle, a pump-action shotgun and a pistol. Cheaper models such as Haiku and ChatGPT place them with a recipe, so the result matches the detailed version at almost no cost. The message box also keeps its attach, microphone and send icons visible."
+  "notes": "New: a Run multiple agents toggle in the message box that splits big builds across parallel helpers. The chunky sticker UI kit (Stud UI Clean) with 1,022 real Roblox icons and a much more accurate icon finder. A scaling tool that checks UI on phones, tablets and desktops and fixes text and buttons that are too small. 25 more fonts plus custom fonts the AI can add. Ten new UI animations (bounce, rubber, flip, drop, heartbeat, jelly and more). Mesh tools for loop cut, decimate and proportional editing. New guides and skills for scaling, motion and fonts."
 }
