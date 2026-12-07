@@ -1,9 +1,9 @@
 {
-  "version": "3.21.107",
-  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.107/Hybrid-Setup-3.21.107.exe",
-  "sha256": "7ebfe1360d0e90af23e6f1224b7bfc5fa009d4e27a066c686b1df776491a86ee",
-  "size": 208179946,
+  "version": "3.21.108",
+  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.108/Hybrid-Setup-3.21.108.exe",
+  "sha256": "e6679ada4f840396d059201f0f99eca45fbbc626ad043d3674f17be8873a30c2",
+  "size": 208317378,
   "force": true,
   "minVersion": "3.21.10",
-  "notes": "Hybrid automatically picks Roblox production playbooks for modeling, map building, UI, animation, and testing. ChatGPT and Claude can reuse guidance already in context. Modeling and UI requests keep their detailed workspace tools in Usage Saver."
+  "notes": "Create editable gateways with open passages and a new native Options panel. Hybrid can save requested local Roblox UI exports when a build reaches its tool limit. VFX edits preserve timeline links, animation edits preserve untouched joints, and map spawns face the first route."
 }
