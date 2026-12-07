@@ -1,9 +1,9 @@
 {
-  "version": "3.21.106",
-  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.106/Hybrid-Setup-3.21.106.exe",
-  "sha256": "0cbde6b5e76aed8a49ba64ba294b1166014dc0e5c23c4361198c1e1aeac9f42f",
-  "size": 208160886,
+  "version": "3.21.107",
+  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.107/Hybrid-Setup-3.21.107.exe",
+  "sha256": "7ebfe1360d0e90af23e6f1224b7bfc5fa009d4e27a066c686b1df776491a86ee",
+  "size": 208179946,
   "force": true,
   "minVersion": "3.21.10",
-  "notes": "Much lower Claude usage when Usage Saver is off: each chat now starts with the tools and guides the request needs, not the whole set. Usage Saver is on by default and asks before you switch it off. Requests for an existing preset (animation, ready-made model, settings panel) run without an AI call. Follow-up messages reuse repeated guidance and identical tool results."
+  "notes": "Hybrid automatically picks Roblox production playbooks for modeling, map building, UI, animation, and testing. ChatGPT and Claude can reuse guidance already in context. Modeling and UI requests keep their detailed workspace tools in Usage Saver."
 }
