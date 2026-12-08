@@ -1,9 +1,9 @@
 {
-  "version": "3.21.112",
-  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.112/Hybrid-Setup-3.21.112.exe",
-  "sha256": "f4065a8645840c3aba53e3ccd894031e22b04243a53abf5a20d060b0e9e45c6a",
-  "size": 208417628,
+  "version": "3.21.113",
+  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.113/Hybrid-Setup-3.21.113.exe",
+  "sha256": "be0c47df96fc791f7eb14f6967a8737c6ca24a23bf8ce7a8c18cf4aeaee6b7f9",
+  "size": 208426884,
   "force": true,
   "minVersion": "3.21.10",
-  "notes": "Simpler and cheaper AI. Icons now come only from the UI catalog (the AI picks the closest catalog icon and never draws or downloads icons unless you say not to use the catalog). Removed the local-model helper step and the web icon lookup, and the automatic tool inventor is off by default. Claude chats now use a 400k context by default, with a setting to go back to 1 million."
+  "notes": "Seven new ready-made models (sofa, mushroom, snowman, cactus, pickaxe, crown, fountain). Faster start: the app no longer freezes for several seconds building wood and metal textures, and 3D thumbnails now load only when the Library tab is open. The app now records Claude context sizes so the 400k limit can be tuned from real use."
 }
