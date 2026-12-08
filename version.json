@@ -1,9 +1,9 @@
 {
-  "version": "3.21.114",
-  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.114/Hybrid-Setup-3.21.114.exe",
-  "sha256": "fa972a6107fe303d96a78b39d3b9cc5baf75f088ffca07b142d389ed95a8667b",
-  "size": 208427330,
+  "version": "3.21.115",
+  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.115/Hybrid-Setup-3.21.115.exe",
+  "sha256": "0a0d8eb87e4b8ebb493daeafd33832c634cbae5ada56699623c4ec290613d7c6",
+  "size": 208784290,
   "force": true,
   "minVersion": "3.21.10",
-  "notes": "AI models build faster and cheaper: the Model workspace now lists the extrude, lathe, sweep, loft and edit tools up front, so the AI no longer has to spend turns searching for them. New context bar in the message box shows how much of the chat window is used (Claude and ChatGPT)."
+  "notes": "New Time Machine: every change to your Model or Design is saved as a version you can compare, restore or branch from, and the AI can use it too. The AI now has 60 Blender-style and Figma-style editor operations it can find and run (bevel, inset, extrude, auto layout, components, tokens). Haiku assistant, a redrawn icon, multi-question cards, Stud UI Clean as the default look, and six new skills for stud UI, stud props, readable horror UI, UI polish and the new editor ops."
 }
