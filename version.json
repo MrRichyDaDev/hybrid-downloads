@@ -1,9 +1,9 @@
 {
-  "version": "3.21.113",
-  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.113/Hybrid-Setup-3.21.113.exe",
-  "sha256": "be0c47df96fc791f7eb14f6967a8737c6ca24a23bf8ce7a8c18cf4aeaee6b7f9",
-  "size": 208426884,
+  "version": "3.21.114",
+  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.114/Hybrid-Setup-3.21.114.exe",
+  "sha256": "fa972a6107fe303d96a78b39d3b9cc5baf75f088ffca07b142d389ed95a8667b",
+  "size": 208427330,
   "force": true,
   "minVersion": "3.21.10",
-  "notes": "Seven new ready-made models (sofa, mushroom, snowman, cactus, pickaxe, crown, fountain). Faster start: the app no longer freezes for several seconds building wood and metal textures, and 3D thumbnails now load only when the Library tab is open. The app now records Claude context sizes so the 400k limit can be tuned from real use."
+  "notes": "AI models build faster and cheaper: the Model workspace now lists the extrude, lathe, sweep, loft and edit tools up front, so the AI no longer has to spend turns searching for them. New context bar in the message box shows how much of the chat window is used (Claude and ChatGPT)."
 }
