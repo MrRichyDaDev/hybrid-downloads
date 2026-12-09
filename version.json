@@ -1,9 +1,9 @@
 {
-  "version": "3.21.116",
-  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.116/Hybrid-Setup-3.21.116.exe",
-  "sha256": "f2260e66469746695a6fe445f82f19cc9190fbbda0412d7c8c65a4fed694b096",
-  "size": 208800052,
+  "version": "3.21.117",
+  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.117/Hybrid-Setup-3.21.117.exe",
+  "sha256": "f9695f8386aa6bb492e007b3c947b46566c5263ecc498efbfc3b3e751ac65d43",
+  "size": 208807477,
   "force": true,
   "minVersion": "3.21.10",
-  "notes": "Editor operations are now checked: if a Model or Design edit would leave broken geometry or go over the limits, it is undone and nothing changes. The AI can read, find, patch and lint your scripts directly, and checks a script for structure mistakes right after it edits one. New skills for Luau architecture, unit tests, mesh performance, script editing, reverse-engineering and detection work with a scope check, and studying public Roblox videos. A look pass on the whole app: Outlook, Lighting, VFX, GFX, Trailer and Settings line up and match the glass style, with quieter scrollbars and clearer keyboard focus. On-PC models are now an optional switch in Settings and hidden by default."
+  "notes": "New optional director and builder modeling: Claude, ChatGPT or Copilot split a model into boxed pieces and check the result, while a model you installed with Ollama builds each piece, one at a time, and is unloaded afterwards. Pieces can never leave their box, a bad result is undone, and a piece can be redone with feedback. It is off by default: switch it on in Settings under On-PC models and choose a builder model. Settings also keeps your chosen builder model when Ollama is closed."
 }
