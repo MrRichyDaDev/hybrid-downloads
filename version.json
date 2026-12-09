@@ -1,9 +1,9 @@
 {
-  "version": "3.21.115",
-  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.115/Hybrid-Setup-3.21.115.exe",
-  "sha256": "0a0d8eb87e4b8ebb493daeafd33832c634cbae5ada56699623c4ec290613d7c6",
-  "size": 208784290,
+  "version": "3.21.116",
+  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.116/Hybrid-Setup-3.21.116.exe",
+  "sha256": "f2260e66469746695a6fe445f82f19cc9190fbbda0412d7c8c65a4fed694b096",
+  "size": 208800052,
   "force": true,
   "minVersion": "3.21.10",
-  "notes": "New Time Machine: every change to your Model or Design is saved as a version you can compare, restore or branch from, and the AI can use it too. The AI now has 60 Blender-style and Figma-style editor operations it can find and run (bevel, inset, extrude, auto layout, components, tokens). Haiku assistant, a redrawn icon, multi-question cards, Stud UI Clean as the default look, and six new skills for stud UI, stud props, readable horror UI, UI polish and the new editor ops."
+  "notes": "Editor operations are now checked: if a Model or Design edit would leave broken geometry or go over the limits, it is undone and nothing changes. The AI can read, find, patch and lint your scripts directly, and checks a script for structure mistakes right after it edits one. New skills for Luau architecture, unit tests, mesh performance, script editing, reverse-engineering and detection work with a scope check, and studying public Roblox videos. A look pass on the whole app: Outlook, Lighting, VFX, GFX, Trailer and Settings line up and match the glass style, with quieter scrollbars and clearer keyboard focus. On-PC models are now an optional switch in Settings and hidden by default."
 }
