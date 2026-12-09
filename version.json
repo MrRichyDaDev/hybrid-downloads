@@ -1,9 +1,9 @@
 {
-  "version": "3.21.118",
-  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.118/Hybrid-Setup-3.21.118.exe",
-  "sha256": "3789bac6bd81933ac46d224e1b63911ed32e5d39779078a06976213953283248",
-  "size": 208807639,
+  "version": "3.21.119",
+  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.119/Hybrid-Setup-3.21.119.exe",
+  "sha256": "22855a50b95961c0fbed1083763a4c03e6db70e17cae3bee28d74ee9d1e1b4f9",
+  "size": 208811238,
   "force": true,
   "minVersion": "3.21.10",
-  "notes": "Reference modeling can automatically select a configured local Hunyuan3D or TripoSR reconstruction route. Studded UI keeps its alternating raised and recessed pattern as panels resize."
+  "notes": "UI and modeling polish: the Model panel shows a clear scene summary, group rows have their own show/hide eye and double-click to select the group, part counts appear on the Parts tab, and filter actions only show while filtering. Narrow windows no longer clip or overlap in Model, Design, Animation, VFX, Trailer, Sound and Lighting. Design canvas presets, the icon library, skills header and add-ons empty state are tidier. Includes the latest icon-routing and Design-intro improvements."
 }
