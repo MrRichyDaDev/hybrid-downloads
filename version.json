@@ -1,9 +1,9 @@
 {
-  "version": "3.21.119",
-  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/v3.21.119/Hybrid-Setup-3.21.119.exe",
-  "sha256": "22855a50b95961c0fbed1083763a4c03e6db70e17cae3bee28d74ee9d1e1b4f9",
-  "size": 208811238,
+  "version": "3.21.120",
+  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/stable/Hybrid-Setup-3.21.120.exe",
+  "sha256": "af518ab1868c95858dc1dfe18b4eb2ad9da3f95d79a7ba5b98925799a5c832be",
+  "size": 208826509,
   "force": true,
   "minVersion": "3.21.10",
-  "notes": "UI and modeling polish: the Model panel shows a clear scene summary, group rows have their own show/hide eye and double-click to select the group, part counts appear on the Parts tab, and filter actions only show while filtering. Narrow windows no longer clip or overlap in Model, Design, Animation, VFX, Trailer, Sound and Lighting. Design canvas presets, the icon library, skills header and add-ons empty state are tidier. Includes the latest icon-routing and Design-intro improvements."
+  "notes": "Hybrid Alpha. Docked question card, step-by-step plan checklist, AI painting on models, gradient presets, Alpha and Beta update channels, workspace guide."
 }
