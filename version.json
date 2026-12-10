@@ -1,9 +1,9 @@
 {
-  "version": "3.21.122",
-  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/stable/Hybrid-Setup-3.21.122.exe",
-  "sha256": "688cd7a0bfc300762688c675e62cc2995a9a6736308906e3203bc71b15e05e79",
-  "size": 208836380,
+  "version": "3.21.123",
+  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/stable/Hybrid-Setup-3.21.123.exe",
+  "sha256": "7078f2416c9829067ae9dfa3c7b55b745d2de8c1dbc1250ff090ef051b504745",
+  "size": 208839815,
   "force": true,
   "minVersion": "3.21.10",
-  "notes": "Hybrid Alpha. You can now see the AI working while it thinks, and Continue picks up where it left off. Each thinking level now works differently, with High and Maximum building and checking more. Simple building requests cost less. Fixed thin parts failing in the sculpt tool. Added exact cropping of reference pictures in Design and GFX."
+  "notes": "Hybrid Alpha. AI web search starts a fallback when the primary provider is slow, reuses recent results, and returns focused page excerpts. Local models prepare long chats faster, and the model workspace saves each generated group in one step. Chat history refreshes faster, and long code replies stream more smoothly."
 }
