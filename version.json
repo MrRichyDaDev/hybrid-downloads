@@ -1,9 +1,9 @@
 {
-  "version": "3.21.120",
-  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/stable/Hybrid-Setup-3.21.120.exe",
-  "sha256": "af518ab1868c95858dc1dfe18b4eb2ad9da3f95d79a7ba5b98925799a5c832be",
-  "size": 208826509,
+  "version": "3.21.121",
+  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/stable/Hybrid-Setup-3.21.121.exe",
+  "sha256": "17b8a55e6539c7e49e1b2a6860290a8a3c0f6fbdc9bb5bf4f4f4090dcedb6b62",
+  "size": 208826800,
   "force": true,
   "minVersion": "3.21.10",
-  "notes": "Hybrid Alpha. Docked question card, step-by-step plan checklist, AI painting on models, gradient presets, Alpha and Beta update channels, workspace guide."
+  "notes": "Hybrid Alpha. Improved reference comparisons, added review coverage for model painting and on-PC builds, and kept Claude effort selections on repairs."
 }
