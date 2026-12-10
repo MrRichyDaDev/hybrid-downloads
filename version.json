@@ -1,9 +1,9 @@
 {
-  "version": "3.21.123",
-  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/stable/Hybrid-Setup-3.21.123.exe",
-  "sha256": "7078f2416c9829067ae9dfa3c7b55b745d2de8c1dbc1250ff090ef051b504745",
-  "size": 208839815,
+  "version": "3.21.124",
+  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/stable/Hybrid-Setup-3.21.124.exe",
+  "sha256": "9ccf432e8167e9721e011faf14686af107a5b2c576cde5a86b2e3aa7787b1557",
+  "size": 208846281,
   "force": true,
   "minVersion": "3.21.10",
-  "notes": "Hybrid Alpha. AI web search starts a fallback when the primary provider is slow, reuses recent results, and returns focused page excerpts. Local models prepare long chats faster, and the model workspace saves each generated group in one step. Chat history refreshes faster, and long code replies stream more smoothly."
+  "notes": "Hybrid Alpha. Local modeling picks tools for maps, sculpts, and precise mesh profiles and can mirror paired details. Visual search prioritizes image references and shows license details when available. Dictation preserves the last audio when you stop, recognizes more Roblox terms, and trims silence. The new simulator tools wire a gather, sell, and upgrade loop with server-side progress and HUD bindings."
 }
