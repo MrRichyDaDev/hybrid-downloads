@@ -1,9 +1,9 @@
 {
-  "version": "3.21.127",
-  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/stable/Hybrid-Setup-3.21.127.exe",
-  "sha256": "f845e6848f055b5a8a47b2280007253e94fe58a7a4ca15db8432343b6033552b",
-  "size": 208863548,
+  "version": "3.21.128",
+  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/stable/Hybrid-Setup-3.21.128.exe",
+  "sha256": "74c0bf2841f893ae65b747cf88d2c594881150d2a03aa4d155198013cca48664",
+  "size": 208863568,
   "force": true,
   "minVersion": "3.21.10",
-  "notes": "Hybrid Alpha. The new Build screen opens Design, Model, GFX, and VFX in one click. Run progress and available token counts stay visible as you switch workspaces. Usage Saver reuses tool schemas and shares identical lookups within a run. The run bar and completion summary show how much tool data Hybrid reused."
+  "notes": "Hybrid Alpha. Choose GPT-6.3 Astra in the ChatGPT model picker with an eligible subscription. If Astra is missing, update Codex and reopen Hybrid. Usage Saver sends a compact tool list for routine Astra requests and keeps the detailed tools for complex builds."
 }
