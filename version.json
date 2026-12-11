@@ -1,9 +1,9 @@
 {
-  "version": "3.21.124",
-  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/stable/Hybrid-Setup-3.21.124.exe",
-  "sha256": "9ccf432e8167e9721e011faf14686af107a5b2c576cde5a86b2e3aa7787b1557",
-  "size": 208846281,
+  "version": "3.21.125",
+  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/stable/Hybrid-Setup-3.21.125.exe",
+  "sha256": "c2f3ab379fdc0b31c23a2f97bcdb66bae95e95310969c862268cfb3654a13c36",
+  "size": 208860765,
   "force": true,
   "minVersion": "3.21.10",
-  "notes": "Hybrid Alpha. Local modeling picks tools for maps, sculpts, and precise mesh profiles and can mirror paired details. Visual search prioritizes image references and shows license details when available. Dictation preserves the last audio when you stop, recognizes more Roblox terms, and trims silence. The new simulator tools wire a gather, sell, and upgrade loop with server-side progress and HUD bindings."
+  "notes": "Hybrid Alpha. Sculpting runs in the background and low-sided meshes follow traced front and side outlines more closely. Visual search prioritizes the subject and finds more useful photo references. Usage Saver now shows progress toward the per-turn token target and lets you continue a paused build. Named tool lookups skip a follow-up call when Hybrid recognizes the full name. GFX has a reference overlay, and VFX playback reuses its static backdrop."
 }
