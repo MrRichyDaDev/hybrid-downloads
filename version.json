@@ -1,9 +1,9 @@
 {
-  "version": "3.21.126",
-  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/stable/Hybrid-Setup-3.21.126.exe",
-  "sha256": "1b948b1b7e132134cd60eabef665ff24639d5bcc8b074905926ab565daf16815",
-  "size": 208863285,
+  "version": "3.21.127",
+  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/stable/Hybrid-Setup-3.21.127.exe",
+  "sha256": "f845e6848f055b5a8a47b2280007253e94fe58a7a4ca15db8432343b6033552b",
+  "size": 208863548,
   "force": true,
   "minVersion": "3.21.10",
-  "notes": "Hybrid Alpha. Model can now make hollow shapes like bowls, cups and wells. Pyramids, cones and domes come out as one smooth mesh. Maps now connect their areas with paths. Button text shows up in Roblox, and rounded buttons keep rounded outlines. The simulator starter creates its own gather, sell and upgrade pads. Reference search finds more real photos and filters out adult pictures. Impact effects use the color you ask for, and animation and effect previews work right away."
+  "notes": "Hybrid Alpha. The new Build screen opens Design, Model, GFX, and VFX in one click. Run progress and available token counts stay visible as you switch workspaces. Usage Saver reuses tool schemas and shares identical lookups within a run. The run bar and completion summary show how much tool data Hybrid reused."
 }
