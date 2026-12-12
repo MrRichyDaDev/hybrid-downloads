@@ -1,9 +1,9 @@
 {
-  "version": "3.21.134",
-  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/stable/Hybrid-Setup-3.21.134.exe",
-  "sha256": "3a78ec65792753bf65868ec07264a2eadcaa80cea24150288ac7f6935a0b010a",
-  "size": 208881644,
+  "version": "3.21.135",
+  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/stable/Hybrid-Setup-3.21.135.exe",
+  "sha256": "2fcb234e6ebb6628f2b46677feab6475f3907ca9d655b8ea982ce1d197fb0133",
+  "size": 208897625,
   "force": true,
   "minVersion": "3.21.10",
-  "notes": "Hybrid Alpha. Fix: updates no longer repeat. A copy that cannot update itself no longer reinstalls the same update over and over, automatic installs stop after two tries, and a downloaded update is reused instead of downloaded again. Old update downloads are cleaned up, which frees disk space."
+  "notes": "Hybrid Alpha. Visual research finds more relevant Roblox UI references and links directly to supporting Creator Docs excerpts. Model checks reuse unchanged geometry during material edits. Usage Saver combines documentation lookups and returns less repeated data. The mobile HUD preset has live counters and health."
 }
