@@ -5,5 +5,5 @@
   "size": 208897625,
   "force": true,
   "minVersion": "3.21.10",
-  "notes": "Hybrid Alpha. Visual research finds more relevant Roblox UI references and links directly to supporting Creator Docs excerpts. Model checks reuse unchanged geometry during material edits. Usage Saver combines documentation lookups and returns less repeated data. The mobile HUD preset has live counters and health."
+  "notes": "Hybrid Alpha. Visual research finds more relevant Roblox UI references and links directly to supporting Creator Docs excerpts. Model checks reuse unchanged geometry during material edits. Usage Saver combines documentation lookups and returns less repeated data. The mobile HUD preset has live counters and health. Exact requests now build instantly on your PC with no AI usage: hinged chests, cups, pipes and plates with exact sizes, HUDs, shops with prices or named tabs, icon sets and backgrounds. Shops get working tabs plus loading, empty and error screens. Icons can have a fill and an outline on one layer. Every workspace shows what Hybrid did and what it cost when a request finishes. Hinged lids keep their hinge in GLB and Roblox exports."
 }
