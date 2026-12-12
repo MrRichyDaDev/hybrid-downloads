@@ -1,9 +1,9 @@
 {
-  "version": "3.21.133",
-  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/stable/Hybrid-Setup-3.21.133.exe",
-  "sha256": "50a813c10aad6fe696fa190702464973c3246b7530a752f9a826a54f2eb83a28",
-  "size": 208880152,
+  "version": "3.21.134",
+  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/stable/Hybrid-Setup-3.21.134.exe",
+  "sha256": "3a78ec65792753bf65868ec07264a2eadcaa80cea24150288ac7f6935a0b010a",
+  "size": 208881644,
   "force": true,
   "minVersion": "3.21.10",
-  "notes": "Hybrid Alpha. Fix: scripts saved while Studio is closed are no longer saved as empty files, and LocalScripts are no longer saved as server Scripts. Game plans now include an architecture section (remotes, server checks, safe saving), so full games reuse Hybrid's save system instead of rewriting it."
+  "notes": "Hybrid Alpha. Fix: updates no longer repeat. A copy that cannot update itself no longer reinstalls the same update over and over, automatic installs stop after two tries, and a downloaded update is reused instead of downloaded again. Old update downloads are cleaned up, which frees disk space."
 }
