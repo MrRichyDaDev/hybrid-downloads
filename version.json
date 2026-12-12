@@ -1,9 +1,9 @@
 {
-  "version": "3.21.128",
-  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/stable/Hybrid-Setup-3.21.128.exe",
-  "sha256": "74c0bf2841f893ae65b747cf88d2c594881150d2a03aa4d155198013cca48664",
-  "size": 208863568,
+  "version": "3.21.129",
+  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/stable/Hybrid-Setup-3.21.129.exe",
+  "sha256": "0a3338cd986b4e16c58d46edd786fd16be09a95d969cd4fb533c446154472ea8",
+  "size": 208872850,
   "force": true,
   "minVersion": "3.21.10",
-  "notes": "Hybrid Alpha. Choose GPT-6.3 Astra in the ChatGPT model picker with an eligible subscription. If Astra is missing, update Codex and reopen Hybrid. Usage Saver sends a compact tool list for routine Astra requests and keeps the detailed tools for complex builds."
+  "notes": "Hybrid Alpha. Each thinking level now has its own token budget, and Extra High stays under 20,000 tokens. Low and Medium ask for shorter, more focused work. The on-PC model now gets Roblox fact cards when a question needs them."
 }
