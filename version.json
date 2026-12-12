@@ -1,9 +1,9 @@
 {
-  "version": "3.21.129",
-  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/stable/Hybrid-Setup-3.21.129.exe",
-  "sha256": "0a3338cd986b4e16c58d46edd786fd16be09a95d969cd4fb533c446154472ea8",
-  "size": 208872850,
+  "version": "3.21.130",
+  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/stable/Hybrid-Setup-3.21.130.exe",
+  "sha256": "18c3f2fd1762bd41a0fdab382a1f91342baf7cb2ae2452c19c24eb1e5059ab84",
+  "size": 208879999,
   "force": true,
   "minVersion": "3.21.10",
-  "notes": "Hybrid Alpha. Each thinking level now has its own token budget, and Extra High stays under 20,000 tokens. Low and Medium ask for shorter, more focused work. The on-PC model now gets Roblox fact cards when a question needs them."
+  "notes": "Hybrid Alpha. New: Hybrid Qwen, a small model trained on Hybrid's own Roblox tools that runs on your PC. Get it in Settings (needs Ollama). Once installed, simple one-step requests like a chest or a heal effect run on your PC and use none of your chat allowance. Anything else still goes to your chat model."
 }
