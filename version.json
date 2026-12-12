@@ -1,9 +1,9 @@
 {
-  "version": "3.21.130",
-  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/stable/Hybrid-Setup-3.21.130.exe",
-  "sha256": "18c3f2fd1762bd41a0fdab382a1f91342baf7cb2ae2452c19c24eb1e5059ab84",
-  "size": 208879999,
+  "version": "3.21.131",
+  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/stable/Hybrid-Setup-3.21.131.exe",
+  "sha256": "6238094eacf59b64cd3be6b6ea1f4f36cd1e0d2be13fdfc5a5c880b17f3beba3",
+  "size": 208878790,
   "force": true,
   "minVersion": "3.21.10",
-  "notes": "Hybrid Alpha. New: Hybrid Qwen, a small model trained on Hybrid's own Roblox tools that runs on your PC. Get it in Settings (needs Ollama). Once installed, simple one-step requests like a chest or a heal effect run on your PC and use none of your chat allowance. Anything else still goes to your chat model."
+  "notes": "Hybrid Alpha. Fix: Hybrid Qwen no longer shows a request as done when a tool answered with a plain-text miss, such as an unknown animation name. Those requests now go to your chat model."
 }
