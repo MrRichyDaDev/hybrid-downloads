@@ -1,9 +1,9 @@
 {
-  "version": "3.21.132",
-  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/stable/Hybrid-Setup-3.21.132.exe",
-  "sha256": "0dc50909cb8bdc803b6149c4ff7f77c547fded950a19a6a7175ac999fb21a952",
-  "size": 208879650,
+  "version": "3.21.133",
+  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/stable/Hybrid-Setup-3.21.133.exe",
+  "sha256": "50a813c10aad6fe696fa190702464973c3246b7530a752f9a826a54f2eb83a28",
+  "size": 208880152,
   "force": true,
   "minVersion": "3.21.10",
-  "notes": "Hybrid Alpha. Exact model builds can create solid boxes and plates with cutouts locally from your dimensions and materials, with zero cloud model calls. Hard-surface reference tracing can preserve square corners, and the modeling tool supports polygon cutouts and paired audits. Usage refresh reads Claude limits from existing chats. Thinking-level budgets give longer jobs more room, and Design can export around an undrawable image while reporting the skipped layer."
+  "notes": "Hybrid Alpha. Fix: scripts saved while Studio is closed are no longer saved as empty files, and LocalScripts are no longer saved as server Scripts. Game plans now include an architecture section (remotes, server checks, safe saving), so full games reuse Hybrid's save system instead of rewriting it."
 }
