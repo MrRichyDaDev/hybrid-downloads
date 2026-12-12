@@ -5,5 +5,5 @@
   "size": 208878790,
   "force": true,
   "minVersion": "3.21.10",
-  "notes": "Hybrid Alpha. Fix: Hybrid Qwen no longer shows a request as done when a tool answered with a plain-text miss, such as an unknown animation name. Those requests now go to your chat model."
+  "notes": "Hybrid Alpha. Fix: Hybrid Qwen no longer shows a request as done when a tool answered with a plain-text miss, such as an unknown animation name. Those requests now go to your chat model. Improved thinking levels and Usage Saver for Sonnet, Opus, GPT-6.3 Astra, and GPT Sol. Build guidance is shorter and uses checks tailored to the workspace. Design and VFX can pair an edit with an audit, and Hybrid rechecks focused repairs locally. Named sound cues can render to WAV on this PC."
 }
