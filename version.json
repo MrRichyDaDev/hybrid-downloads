@@ -1,9 +1,9 @@
 {
-  "version": "3.21.131",
-  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/stable/Hybrid-Setup-3.21.131.exe",
-  "sha256": "6238094eacf59b64cd3be6b6ea1f4f36cd1e0d2be13fdfc5a5c880b17f3beba3",
-  "size": 208878790,
+  "version": "3.21.132",
+  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/stable/Hybrid-Setup-3.21.132.exe",
+  "sha256": "0dc50909cb8bdc803b6149c4ff7f77c547fded950a19a6a7175ac999fb21a952",
+  "size": 208879650,
   "force": true,
   "minVersion": "3.21.10",
-  "notes": "Hybrid Alpha. Fix: Hybrid Qwen no longer shows a request as done when a tool answered with a plain-text miss, such as an unknown animation name. Those requests now go to your chat model. Improved thinking levels and Usage Saver for Sonnet, Opus, GPT-6.3 Astra, and GPT Sol. Build guidance is shorter and uses checks tailored to the workspace. Design and VFX can pair an edit with an audit, and Hybrid rechecks focused repairs locally. Named sound cues can render to WAV on this PC."
+  "notes": "Hybrid Alpha. Exact model builds can create solid boxes and plates with cutouts locally from your dimensions and materials, with zero cloud model calls. Hard-surface reference tracing can preserve square corners, and the modeling tool supports polygon cutouts and paired audits. Usage refresh reads Claude limits from existing chats. Thinking-level budgets give longer jobs more room, and Design can export around an undrawable image while reporting the skipped layer."
 }
