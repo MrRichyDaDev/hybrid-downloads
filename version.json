@@ -1,9 +1,9 @@
 {
-  "version": "3.21.135",
-  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/stable/Hybrid-Setup-3.21.135.exe",
-  "sha256": "2fcb234e6ebb6628f2b46677feab6475f3907ca9d655b8ea982ce1d197fb0133",
-  "size": 208897625,
+  "version": "3.21.136",
+  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/stable/Hybrid-Setup-3.21.136.exe",
+  "sha256": "73d21afb6cc5eaaf617f8247aada5b9863f4b5e6ab6423d9547e608eb182c2aa",
+  "size": 208903351,
   "force": true,
   "minVersion": "3.21.10",
-  "notes": "Hybrid Alpha. Visual research finds more relevant Roblox UI references and links directly to supporting Creator Docs excerpts. Model checks reuse unchanged geometry during material edits. Usage Saver combines documentation lookups and returns less repeated data. The mobile HUD preset has live counters and health. Exact requests now build instantly on your PC with no AI usage: hinged chests, cups, pipes and plates with exact sizes, HUDs, shops with prices or named tabs, icon sets and backgrounds. Shops get working tabs plus loading, empty and error screens. Icons can have a fill and an outline on one layer. Every workspace shows what Hybrid did and what it cost when a request finishes. Hinged lids keep their hinge in GLB and Roblox exports."
+  "notes": "Hybrid Alpha. A new layout: one sidebar with New build, Workspaces, Skills, Files, your recent builds and a profile menu; a slim icon strip beside every workspace; a centred home and conversation; and settings with a section list. Exact tables, doors, stairs, shelves and fences, tidier HUD layouts, and more icon shapes with shading."
 }
