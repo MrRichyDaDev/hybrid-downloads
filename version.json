@@ -1,9 +1,9 @@
 {
-  "version": "3.21.137",
-  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/stable/Hybrid-Setup-3.21.137.exe",
-  "sha256": "ba037d0cc29bd4a9b80ae12583f339a69354ba79ce3c2f4059d0847c2dc8264d",
-  "size": 621967423,
+  "version": "3.21.138",
+  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/stable/Hybrid-Setup-3.21.138.exe",
+  "sha256": "601a8ca8c9a270fd3b7af1bd1938834d3cc036569c6de9ab7cb44a797eb914de",
+  "size": 621967346,
   "force": true,
   "minVersion": "3.21.10",
-  "notes": "Hybrid Alpha. The Windows installer includes an on-device research and modeling helper. In Model, Text to 3D builds supported realistic, low-poly, and voxel props with editable parts. A connected GPT Luna or Claude Haiku can help select a style if the local helper cannot. Image to 3D uses the configured local reconstruction runtime."
+  "notes": "Hybrid Alpha. Model checks reuse unchanged reports and return less repeated data. Geometry edits and selection changes still get fresh checks. Interrupted ChatGPT runs retain the token usage the provider already reported. The installer includes the local research and modeling helper."
 }
