@@ -1,9 +1,9 @@
 {
-  "version": "3.21.136",
-  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/stable/Hybrid-Setup-3.21.136.exe",
-  "sha256": "73d21afb6cc5eaaf617f8247aada5b9863f4b5e6ab6423d9547e608eb182c2aa",
-  "size": 208903351,
+  "version": "3.21.137",
+  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/stable/Hybrid-Setup-3.21.137.exe",
+  "sha256": "ba037d0cc29bd4a9b80ae12583f339a69354ba79ce3c2f4059d0847c2dc8264d",
+  "size": 621967423,
   "force": true,
   "minVersion": "3.21.10",
-  "notes": "Hybrid Alpha. A new layout: one sidebar with New build, Workspaces, Skills, Files, your recent builds and a profile menu; a slim icon strip beside every workspace; a centred home and conversation; and settings with a section list. Exact tables, doors, stairs, shelves and fences, tidier HUD layouts, and more icon shapes with shading."
+  "notes": "Hybrid Alpha. The Windows installer includes an on-device research and modeling helper. In Model, Text to 3D builds supported realistic, low-poly, and voxel props with editable parts. A connected GPT Luna or Claude Haiku can help select a style if the local helper cannot. Image to 3D uses the configured local reconstruction runtime."
 }
