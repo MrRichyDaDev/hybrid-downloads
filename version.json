@@ -1,9 +1,9 @@
 {
-  "version": "3.21.139",
-  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/stable/Hybrid-Setup-3.21.139.exe",
-  "sha256": "83171b3d001c5214305bec59b0a1528682b607e90a1ea9d522a17b9796671f70",
-  "size": 621976064,
-  "force": true,
-  "minVersion": "3.21.10",
-  "notes": "Models no longer clip: parts that poke through, objects pushed into each other and flickering faces are fixed automatically after every change. Model requests cost less (smaller start on Claude, under 20k new tokens on the tested builds). A picture in a Model request can become a local 3D version first (TripoSR, one model at a time with heat and memory checks). Clearer message when Codex is too old for a ChatGPT model. Text that is hard to read on coloured bars is now caught by the design check. Cleaner command palette."
+    "version":  "3.21.140",
+    "url":  "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/stable/Hybrid-Setup-3.21.140.exe",
+    "sha256":  "f9bf5bcbe437eee9eff6a45fb907ab9753305f83b5937d3404d62cff2113aff8",
+    "size":  621984566,
+    "force":  true,
+    "minVersion":  "3.21.10",
+    "notes":  "Retrying a failed mesh reconstruction reuses the saved reference image. Repeated model checks skip work when the geometry and reference palette are unchanged. Open Check for updates from the profile menu even when the sidebar is collapsed."
 }
