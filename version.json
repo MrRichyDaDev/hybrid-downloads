@@ -1,9 +1,9 @@
 {
-  "version": "3.21.141",
-  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/stable/Hybrid-Setup-3.21.141.exe",
-  "sha256": "7398ad3885e5920f99635af84d2ed66e808c852fd2df5227ba997e037e82aea0",
-  "size": 621984199,
+  "version": "3.21.142",
+  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/stable/Hybrid-Setup-3.21.142.exe",
+  "sha256": "660be118f56525270744c7874a6bc320e69093bec3ff8d5d0fbbcf742619511a",
+  "size": 621986340,
   "force": true,
   "minVersion": "3.21.10",
-  "notes": "Stable Fast 3D works together with TripoSR when both are set up on your PC: the closer shape is kept and painted with Stable Fast 3D colours. Fewer repeated instructions in Claude chats. Floating specks are removed from local 3D models."
+  "notes": "Usage Saver handles exact Design, VFX and animation edits, workspace audits, and named GLB exports on your PC. Older exports are protected. Hybrid reuses repeated workspace guidance and sends less data for structured Studio reads. The Claude usage display shows fractions of a percentage point when available."
 }
