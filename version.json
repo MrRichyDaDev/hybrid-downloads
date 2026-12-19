@@ -1,9 +1,9 @@
 {
-  "version": "3.21.143",
-  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/stable/Hybrid-Setup-3.21.143.exe",
-  "sha256": "05f07ac52b6cab5304e1d0c3d115aacc22b161326d0b167d5cced850d1edc7a3",
-  "size": 621993431,
+  "version": "3.21.144",
+  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/stable/Hybrid-Setup-3.21.144.exe",
+  "sha256": "84cdadd883ac7afddd70f2d906fc242b54947bdcd124cf7c36ecd79dc54e6815",
+  "size": 622000319,
   "force": true,
   "minVersion": "3.21.10",
-  "notes": "Cheaper Claude and ChatGPT: fewer wasted steps in Model, VFX and UI work (Claude about 28% cheaper on our test tasks, same quality). Fixed the Usage view counting Claude chats too high after the first message. Roblox export check: meshes over Roblox's triangle limits, far-from-origin pivots and unsupported materials are flagged when you export. Model workspace opens about twice as fast; unsaved Design, VFX and Animation edits are saved when you close the window. Stud UI screens now pass phone size checks; VFX recipes no longer stack duplicates."
+  "notes": "Open Birdie from Build, Research, or with Ctrl+Shift+Y. Type or dictate on your PC, gather public web and Roblox sources, and choose which excerpts to add to a Build draft. Birdie uses no model subscription allowance for gathering. Usage Saver also reuses equivalent research reads across model routes."
 }
