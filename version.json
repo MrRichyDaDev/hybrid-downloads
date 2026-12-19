@@ -1,9 +1,9 @@
 {
-  "version": "3.21.142",
-  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/stable/Hybrid-Setup-3.21.142.exe",
-  "sha256": "660be118f56525270744c7874a6bc320e69093bec3ff8d5d0fbbcf742619511a",
-  "size": 621986340,
+  "version": "3.21.143",
+  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/stable/Hybrid-Setup-3.21.143.exe",
+  "sha256": "05f07ac52b6cab5304e1d0c3d115aacc22b161326d0b167d5cced850d1edc7a3",
+  "size": 621993431,
   "force": true,
   "minVersion": "3.21.10",
-  "notes": "Usage Saver handles exact Design, VFX and animation edits, workspace audits, and named GLB exports on your PC. Older exports are protected. Hybrid reuses repeated workspace guidance and sends less data for structured Studio reads. The Claude usage display shows fractions of a percentage point when available."
+  "notes": "Cheaper Claude and ChatGPT: fewer wasted steps in Model, VFX and UI work (Claude about 28% cheaper on our test tasks, same quality). Fixed the Usage view counting Claude chats too high after the first message. Roblox export check: meshes over Roblox's triangle limits, far-from-origin pivots and unsupported materials are flagged when you export. Model workspace opens about twice as fast; unsaved Design, VFX and Animation edits are saved when you close the window. Stud UI screens now pass phone size checks; VFX recipes no longer stack duplicates."
 }
