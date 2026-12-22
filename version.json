@@ -1,9 +1,9 @@
 {
-  "version": "3.21.145",
-  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/stable/Hybrid-Setup-3.21.145.exe",
-  "sha256": "a99ac5ed788fc4bca1a023c80baba38f18e92fafdf02a3e17875fb759c857f1b",
-  "size": 622017079,
+  "version": "3.21.146",
+  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/stable/Hybrid-Setup-3.21.146.exe",
+  "sha256": "e1c8e66fca415329a2d6614452a5b1808d935a3cff0fe925b9d3e0fe0f4b39d6",
+  "size": 622090140,
   "force": true,
   "minVersion": "3.21.10",
-  "notes": "Plan and build a whole game in three styles: stud, realistic, and low to mid poly. A research team looks at similar games and writes a short brief with sources. Plan mode shows an editable plan before anything is built, and every game step is its own build. Models come out smoother, flat faces use far fewer triangles, and surfaces of different colors no longer flicker. One tool gives a whole model a single look. Claude Opus 5.6 and Sonnet 5.6 are in the model list. Chats scroll and reopen better, and paused builds continue more reliably. The app engine has the latest security fixes."
+  "notes": "Many requests finish in fewer steps, so they use less of your AI limit. New ready-made UI screens: inventory with search, quests, daily rewards, and settings with working sliders. New models: a detailed sword with glow, gem and guard options, and a pickup truck. Buildings follow low poly and mid poly requests in one step. New animations: three dances, seven walk styles, and mining and chopping loops. New effects: a rainbow aura and light pillars that fade out."
 }
