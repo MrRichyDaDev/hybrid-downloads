@@ -1,9 +1,9 @@
 {
-  "version": "3.21.144",
-  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/stable/Hybrid-Setup-3.21.144.exe",
-  "sha256": "84cdadd883ac7afddd70f2d906fc242b54947bdcd124cf7c36ecd79dc54e6815",
-  "size": 622000319,
+  "version": "3.21.145",
+  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/stable/Hybrid-Setup-3.21.145.exe",
+  "sha256": "a99ac5ed788fc4bca1a023c80baba38f18e92fafdf02a3e17875fb759c857f1b",
+  "size": 622017079,
   "force": true,
   "minVersion": "3.21.10",
-  "notes": "Open Birdie from Build, Research, or with Ctrl+Shift+Y. Type or dictate on your PC, gather public web and Roblox sources, and choose which excerpts to add to a Build draft. Birdie uses no model subscription allowance for gathering. Usage Saver also reuses equivalent research reads across model routes."
+  "notes": "Plan and build a whole game in three styles: stud, realistic, and low to mid poly. A research team looks at similar games and writes a short brief with sources. Plan mode shows an editable plan before anything is built, and every game step is its own build. Models come out smoother, flat faces use far fewer triangles, and surfaces of different colors no longer flicker. One tool gives a whole model a single look. Claude Opus 5.6 and Sonnet 5.6 are in the model list. Chats scroll and reopen better, and paused builds continue more reliably. The app engine has the latest security fixes."
 }
