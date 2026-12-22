@@ -1,9 +1,9 @@
 {
-  "version": "3.21.146",
-  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/stable/Hybrid-Setup-3.21.146.exe",
-  "sha256": "e1c8e66fca415329a2d6614452a5b1808d935a3cff0fe925b9d3e0fe0f4b39d6",
-  "size": 622090140,
+  "version": "3.21.147",
+  "url": "https://github.com/MrRichyDaDev/hybrid-downloads/releases/download/stable/Hybrid-Setup-3.21.147.exe",
+  "sha256": "65595b29b3194738f78f97aaabfe55d08c114a7b8dcf172b9cb6a2d1464ee263",
+  "size": 622089280,
   "force": true,
   "minVersion": "3.21.10",
-  "notes": "Many requests finish in fewer steps, so they use less of your AI limit. New ready-made UI screens: inventory with search, quests, daily rewards, and settings with working sliders. New models: a detailed sword with glow, gem and guard options, and a pickup truck. Buildings follow low poly and mid poly requests in one step. New animations: three dances, seven walk styles, and mining and chopping loops. New effects: a rainbow aura and light pillars that fade out."
+  "notes": "Exported UI screens were play-tested in Roblox Studio and fixed. Sliders in exported settings screens now move. Buttons grow evenly from the centre and are no longer cut off. Inventory search leaves no gaps, and the selected item has a clear outline. Exported stud inventories use about 60% fewer objects. Glowing effects keep their colours in daylight instead of turning white. Models exported as separate parts have clean shading. No more false warning about clearing objects when exporting stud screens."
 }
